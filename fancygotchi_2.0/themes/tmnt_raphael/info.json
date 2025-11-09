@@ -1,0 +1,8 @@
+{
+  "author": "Frankenstein City / TMNT Toolkit",
+  "version": "1.0.0",
+  "resolutions": "480x320",
+  "display": "waveshare35lcd",
+  "character": "raphael",
+  "notes": "Teenage Mutant Ninja Terminal - Raphael theme"
+}
